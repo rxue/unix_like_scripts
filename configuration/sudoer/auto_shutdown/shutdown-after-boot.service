@@ -1,0 +1,11 @@
+[Unit]
+Description=Force shutdown 30 minutes after system boot
+After=multi-user.target
+
+[Service]
+Type=simple
+ExecStart=/usr/local/bin/shutdown-after-boot.sh
+User=root
+
+[Install]
+WantedBy=multi-user.target
